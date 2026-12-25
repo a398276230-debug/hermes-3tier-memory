@@ -1,0 +1,6 @@
+name: pimc
+version: 0.1.0
+description: "In-place, cache-stable session chapters with reversible tool reduction."
+pip_dependencies: []
+requires_env: []
+hooks: []

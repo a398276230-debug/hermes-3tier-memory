@@ -1,0 +1,11 @@
+[project]
+name = "hermes-3tier-memory"
+version = "0.1.0"
+description = "Hermes native 3-tier hybrid memory architecture (L1 pimc + L2 entity_registry + L3 hindsight_hub)"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.pytest.ini_options]
+testpaths = ["tests", "plugins/context_engine/pimc"]
+pythonpath = ["plugins/context_engine", "plugins/memory"]
+addopts = "-q"

@@ -1,0 +1,7 @@
+name: hermes_3tier
+version: 0.1.0
+description: "Scoped entity registry, Hindsight recall and durable chat ingest."
+pip_dependencies: []
+requires_env: []
+hooks:
+  - pre_gateway_dispatch
